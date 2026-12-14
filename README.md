@@ -133,6 +133,10 @@ These are retained command strings, not successful output transcripts. Parts 1 a
 
 [Full troubleshooting runbook](docs/troubleshooting-runbook.md) · [Observed CLI command strings](evidence/observed-cli-commands.txt)
 
+## Offline configuration inspection
+
+[JavaScript inspection utility](scripts/inspect-ios-configs.mjs) · [Usage and six offline assertions](docs/offline-inspection.md). The new utility lists saved IOS configuration entries, not live device state.
+
 ## Repository structure and evidence
 
 - [Part 1 — Static routing and ACL](configs/part1-static-routing.ios)
