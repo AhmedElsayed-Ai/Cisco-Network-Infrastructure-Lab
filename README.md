@@ -155,3 +155,9 @@ Network infrastructure configuration, IPv4 addressing, static routing, OSPF conf
 ## Evidence limitations
 
 This is academic simulation work. No new Packet Tracer simulation, adjacency verification, connectivity test or configuration correction was performed during portfolio preparation. Original .pkt files and decoded full XML are withheld because they contain authentication-related settings. The public repository does not claim measured latency, throughput, packet loss, security-policy enforcement, or real-world network availability.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** Cisco IOS CLI configuration, JavaScript (offline analysis utility), Mermaid, Markdown.
+
+Three saved Packet Tracer simulations are represented by selected original configuration excerpts and command-history strings. Six offline assertions passed against the published excerpts; no live simulator packet tests were performed. The JavaScript utility was added during review.
