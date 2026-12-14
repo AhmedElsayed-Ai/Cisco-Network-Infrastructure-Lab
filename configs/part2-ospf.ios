@@ -1,0 +1,36 @@
+! Selected running-config lines from AhmedElsayed-Part2.pkt
+! Router-A
+interface GigabitEthernet0/0
+ ip address 192.168.1.254 255.255.255.0
+interface GigabitEthernet0/1
+ ip address 192.168.10.1 255.255.255.0
+router ospf 1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 192.168.10.0 0.0.0.255 area 0
+!
+! Router-B
+interface GigabitEthernet0/0
+ ip address 192.168.2.254 255.255.255.0
+interface GigabitEthernet0/1
+ ip address 192.168.10.254 255.255.255.0
+ ip access-group 110 out
+interface GigabitEthernet0/2
+ ip address 192.168.20.1 255.255.255.0
+ ip access-group 110 out
+router ospf 1
+ network 192.168.2.0 0.0.0.255 area 0
+ network 192.168.10.0 0.0.0.255 area 0
+ network 192.168.20.0 0.0.0.255 area 0
+access-list 110 deny ip 192.168.2.0 0.0.0.255 192.168.3.0 0.0.0.255
+access-list 110 deny ip 192.168.3.0 0.0.0.255 192.168.2.0 0.0.0.255
+access-list 110 permit ip any any
+!
+! Router-C
+interface GigabitEthernet0/0
+ ip address 192.168.3.254 255.255.255.0
+interface GigabitEthernet0/1
+ ip address 192.168.20.254 255.255.255.0
+router ospf 1
+ network 192.168.3.0 0.0.0.255 area 0
+ network 192.168.20.0 0.0.0.255 area 0
+! Historical excerpts; ACL placement retained, not corrected or tested.
