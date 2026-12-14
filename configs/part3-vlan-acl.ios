@@ -1,0 +1,27 @@
+! Selected running-config lines from AhmedElsayed-Part3.pkt
+! Switch.A
+interface FastEthernet0/4
+ switchport access vlan 2
+ switchport mode access
+interface FastEthernet0/5
+ switchport access vlan 2
+ switchport mode access
+interface FastEthernet0/6
+ switchport mode trunk
+interface FastEthernet0/7
+ switchport access vlan 2
+ switchport mode access
+!
+! Router.A
+interface GigabitEthernet0/0.1
+ encapsulation dot1Q 1 native
+ ip address 10.1.1.254 255.255.255.0
+interface GigabitEthernet0/0.2
+ encapsulation dot1Q 2
+ ip address 10.1.2.254 255.255.255.0
+ ip access-group 120 in
+access-list 120 permit tcp host 10.1.1.1 host 10.1.2.1 eq 443
+access-list 120 permit tcp host 10.1.1.1 host 10.1.2.1 eq 1433
+access-list 120 deny ip any host 10.1.2.1
+access-list 120 permit ip any any
+! Historical excerpts, not a corrected or complete deployment script.
