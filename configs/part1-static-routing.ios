@@ -1,0 +1,20 @@
+! Extracted selected running-config lines from AhmedElsayed-Part1.pkt
+! Device labels from Packet Tracer, not IOS hostnames. Credentials omitted.
+! RouterA
+interface GigabitEthernet0/0
+ ip address 172.16.1.254 255.255.255.0
+interface GigabitEthernet0/1
+ ip address 172.16.3.1 255.255.255.0
+ ip access-group 101 out
+ip route 172.16.2.0 255.255.255.0 172.16.3.254
+access-list 101 deny tcp host 172.16.1.1 host 172.16.2.1 eq www
+access-list 101 deny tcp host 172.16.1.1 host 172.16.2.1 eq 443
+access-list 101 permit ip any any
+!
+! RouterB
+interface GigabitEthernet0/0
+ ip address 172.16.2.254 255.255.255.0
+interface GigabitEthernet0/1
+ ip address 172.16.3.254 255.255.255.0
+ip route 172.16.1.0 255.255.255.0 172.16.3.1
+! Selected historical settings, not a complete deployment script.
