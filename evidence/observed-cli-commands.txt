@@ -1,0 +1,14 @@
+Selected unique command strings decoded from the Packet Tracer command history.
+Not output transcripts and not evidence of successful execution.
+Parts 1 and 2 share recorded command history; commands cannot all be attributed to the current saved topology.
+Parts 1–3:
+show ip interface brief
+ping 172.16.3.254
+show running-config
+show ip route
+show ip ospf neighbor
+show version
+Additional strings in Part 3:
+show vlan brief
+show access-lists
+show interfaces trunk
