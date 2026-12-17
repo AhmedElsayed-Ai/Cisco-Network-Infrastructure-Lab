@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed · triOS College · Academic Cisco Packet Tracer lab**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 A three-part network infrastructure case study demonstrating IPv4 addressing, static routing, dynamic OSPF routing, VLAN segmentation, router-on-a-stick and extended access control lists. The portfolio emphasizes troubleshooting the forwarding path, not simply entering configuration commands.
 
